@@ -1,0 +1,28 @@
+{
+  "citations": [
+    "[bbc.com](https://www.bbc.com)",
+    "[techcouver.com](https://techcouver.com)",
+    "[securityaffairs.com](https://securityaffairs.com)",
+    "[blog.google](https://blog.google)",
+    "[ndtvprofit.com](https://www.ndtvprofit.com)"
+  ],
+  "design_plan": "rng(seed=42)->hero_video; AIDA: Attention(hero headline), Interest(comparison + market context), Desire(cache advantage), Action(CTA); hero max-width math 1120px ~2.5 lines; bento density proven via grid-auto-flow:dense; label sweep ensures Folk, Orchids, Siri, ChatGPT, Gemini, Grok mentioned; button contrast checked (ink on paper, white secondary).",
+  "generated_at": "2026-07-01T19:11:31.669519+00:00",
+  "headline": "Super vs Orchids \u2014 Personal AI Agents for Real Computer Work",
+  "site_brief": {
+    "audience": "people comparing Super with Orchids",
+    "competitor": "Orchids",
+    "goal": "Create a fair but persuasive competitor comparison page for Super vs Orchids. Use supplied sources for current facts, avoid fake claims, and make the practical argument that Super is better suited for repeated computer-use work because its cache can lower repeated execution cost.",
+    "kind": "competitor_comparison",
+    "queries": [
+      "Orchids AI agent",
+      "Orchids AI assistant",
+      "Orchids automation",
+      "personal AI agents",
+      "computer use AI agent"
+    ],
+    "slug": "super-vs-orchids",
+    "title": "Super vs Orchids"
+  },
+  "summary": "A fair, evidence\u2011backed comparison of Super vs Orchids for people evaluating personal AI agents. Orchids explores experimental automation and messaging\u2011first assistants. Super is built for durable computer\u2011use workflows, with a reusable computer\u2011use cache that makes repeated tasks faster and cheaper over time."
+}
